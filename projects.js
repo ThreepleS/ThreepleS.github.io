@@ -73,6 +73,25 @@ const PROJECTS = [
     ]
   },
   {
+    id: "mycard-portfolio",
+    title: "Личный сайт-портфолио (MyCard)",
+    category: "ready",
+    statusLabel: "Готов",
+    statusClass: "status-ready",
+    platform: "Web (GitHub Pages)",
+    codeStatus: "Открытый код",
+    isOpenSource: true,
+    description:
+      "Да, этот сайт тоже проект — статичный одностраничник без админок и бэкенда, собранный за 1 промпт, чтобы наконец красиво собрать в одном месте всё, что накопилось.",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/ThreepleS/ThreepleS.github.io",
+        type: "github"
+      }
+    ]
+  },
+  {
     id: "sbrowser",
     title: "SBrowser",
     category: "frozen",
@@ -336,3 +355,4 @@ document.addEventListener("DOMContentLoaded", () => {
   setupFilters();
   initParticles();
 });
+
