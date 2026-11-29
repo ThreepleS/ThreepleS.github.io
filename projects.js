@@ -35,6 +35,25 @@ const PROJECTS = [
     ]
   },
   {
+    id: "lightshop",
+    title: "LightShop",
+    category: "ready",
+    statusLabel: "Готов",
+    statusClass: "status-ready",
+    platform: "Windows / Web (локально)",
+    codeStatus: "Открытый код",
+    isOpenSource: true,
+    description:
+      "Лёгкий локальный фоторедактор без рекламы и регистрации (React + FastAPI): слои, режимы наложения, кисти, лассо, волшебная палочка, AI-удаление фона и умное выделение объектов полностью оффлайн.",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/ThreepleS/LightShop",
+        type: "github"
+      }
+    ]
+  },
+  {
     id: "warehouse-boxcalc",
     title: "Склад Калькулятор",
     category: "ready",
